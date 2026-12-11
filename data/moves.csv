@@ -1,1 +1,5 @@
 date,type,code,name,qty,customer,source,memo
+2026-12-11,출고,P01,수분 토너,2,C-003,sale-1211.txt,
+2026-12-11,출고,P02,영양 크림,1,C-007,sale-1211.txt,
+2026-12-11,입고,P03,비타 세럼,10,,receiving-1211.csv,가짜공급처
+2026-12-11,입고,P01,수분 토너,5,,receiving-1211.csv,가짜공급처
